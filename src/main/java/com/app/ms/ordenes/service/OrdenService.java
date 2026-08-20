@@ -65,7 +65,7 @@ public class OrdenService {
         return  responseDTO;
     }
 
-    public List<OrdenResponseDTO> getAllOrdenes(){
+    public List<OrdenResponseDTO>  getAllOrdenes(){
         List<OrdenResponseDTO> orResponseList = new ArrayList<>();
         List<Orden> ordenesList = ordenRepository.findAll();
         orResponseList = ordenesList.stream().map(
